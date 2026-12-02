@@ -28,14 +28,16 @@ Everything goes through the [GitHub CLI](https://cli.github.com/), so there's no
 
 ## Install
 
+Download `GitHub-PRs.alfredworkflow` from the [latest release](https://github.com/squatto/alfred-github-prs/releases/latest) and double-click it. Alfred asks you to import the workflow and then shows its configuration sheet. To update, install a newer release the same way; your settings are kept.
+
+To build it from source instead:
+
 ```bash
 git clone https://github.com/squatto/alfred-github-prs.git
 cd alfred-github-prs
 python3 build.py
 open "dist/GitHub PRs.alfredworkflow"
 ```
-
-Alfred asks you to import the workflow and then shows its configuration sheet. To update later, pull, rebuild and open the file again; your settings are kept.
 
 ## Use
 
