@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>local.alfred.github-prs</string>
+	<key>category</key>
+	<string>Productivity</string>
+	<key>connections</key>
+	<dict>
+		<key>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A01</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A02</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A03</string>
+				<key>modifiers</key>
+				<integer>1048576</integer>
+				<key>modifiersubtext</key>
+				<string>Copy URL to clipboard</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A03</string>
+				<key>modifiers</key>
+				<integer>524288</integer>
+				<key>modifiersubtext</key>
+				<string>Copy owner/repo#number to clipboard</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A03</string>
+				<key>modifiers</key>
+				<integer>131072</integer>
+				<key>modifiersubtext</key>
+				<string>Copy Markdown link to clipboard</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A03</string>
+				<key>modifiers</key>
+				<integer>262144</integer>
+				<key>modifiersubtext</key>
+				<string>Copy branch name to clipboard</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A02</string>
+				<key>modifiers</key>
+				<integer>1572864</integer>
+				<key>modifiersubtext</key>
+				<string>Open the Jira ticket</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A02</string>
+				<key>modifiers</key>
+				<integer>8388608</integer>
+				<key>modifiersubtext</key>
+				<string>Open the Jira ticket</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A03</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A04</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>squatto</string>
+	<key>description</key>
+	<string>Find GitHub pull requests with the gh CLI</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>GitHub PRs</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>pr</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>1</integer>
+				<key>queuemode</key>
+				<integer>2</integer>
+				<key>runningsubtext</key>
+				<string>Asking GitHub…</string>
+				<key>script</key>
+				<string>/usr/bin/python3 ghpr.py filter "$1"</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>Number, repo#number, URL, or words from the title</string>
+				<key>title</key>
+				<string>Search your GitHub pull requests</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A01</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>browser</key>
+				<string></string>
+				<key>skipqueryencode</key>
+				<true/>
+				<key>skipvarencode</key>
+				<false/>
+				<key>spaces</key>
+				<string></string>
+				<key>url</key>
+				<string>{query}</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.openurl</string>
+			<key>uid</key>
+			<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A02</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>autopaste</key>
+				<false/>
+				<key>clipboardtext</key>
+				<string>{query}</string>
+				<key>ignoredynamicplaceholders</key>
+				<false/>
+				<key>transient</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.clipboard</string>
+			<key>uid</key>
+			<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A03</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>lastpathcomponent</key>
+				<false/>
+				<key>onlyshowifquerypopulated</key>
+				<true/>
+				<key>removeextension</key>
+				<false/>
+				<key>text</key>
+				<string>Copied {var:copied}</string>
+				<key>title</key>
+				<string>GitHub PRs</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.output.notification</string>
+			<key>uid</key>
+			<string>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A04</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string>Search GitHub pull requests with the gh CLI.
+
+pr                 Recent PRs you wrote, are assigned to, or review.
+                   PRs waiting on your review are pinned to the top.
+pr 1234            PRs numbered 1234 in your configured orgs/repos
+pr main#1234       That PR in a specific repo (owner/repo#1234 works too)
+pr &lt;GitHub URL&gt;    Look up a pasted PR link
+pr some words      Search PR titles
+
+Open PRs show their review decision and CI status.
+
+⏎ open in browser · ⌘⏎ copy URL · ⌥⏎ copy owner/repo#123
+⇧⏎ copy Markdown link · ⌃⏎ copy branch name · ⌥⌘⏎ or fn⏎ open the Jira ticket
+⇧ Quick Look · ⌘C copy URL · ⌘L Large Type
+
+Requires the GitHub CLI signed in: brew install gh &amp;&amp; gh auth login
+</string>
+	<key>uidata</key>
+	<dict>
+		<key>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A01</key>
+		<dict>
+			<key>xpos</key>
+			<integer>40</integer>
+			<key>ypos</key>
+			<integer>120</integer>
+		</dict>
+		<key>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A02</key>
+		<dict>
+			<key>xpos</key>
+			<integer>300</integer>
+			<key>ypos</key>
+			<integer>40</integer>
+		</dict>
+		<key>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A03</key>
+		<dict>
+			<key>xpos</key>
+			<integer>300</integer>
+			<key>ypos</key>
+			<integer>200</integer>
+		</dict>
+		<key>6F1C2B0A-1E4D-4C3B-9A51-0F7E2D8B1A04</key>
+		<dict>
+			<key>xpos</key>
+			<integer>500</integer>
+			<key>ypos</key>
+			<integer>200</integer>
+		</dict>
+	</dict>
+	<key>userconfigurationconfig</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>my-org, another-org</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Limit searches to repos owned by these GitHub orgs or users (comma or space separated). Leave blank to search everything you can see.</string>
+			<key>label</key>
+			<string>Orgs / Users</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>gh_owners</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<true/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string>Include my personal repos</string>
+			</dict>
+			<key>description</key>
+			<string>Also search repos owned by your own GitHub account. Unchecked with no orgs above, your personal repos are excluded.</string>
+			<key>label</key>
+			<string>Personal Repos</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>gh_include_personal</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+				<key>verticalsize</key>
+				<integer>4</integer>
+			</dict>
+			<key>description</key>
+			<string>Only search these repos inside their orgs (one per line, or comma separated). Use owner/repo, or just the repo name when exactly one org is listed above. Orgs above with no repo listed here are still searched in full.</string>
+			<key>label</key>
+			<string>Limit to Repos</string>
+			<key>type</key>
+			<string>textarea</string>
+			<key>variable</key>
+			<string>gh_repos</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>all</string>
+				<key>pairs</key>
+				<array>
+					<array>
+						<string>Open, merged and closed</string>
+						<string>all</string>
+					</array>
+					<array>
+						<string>Open only</string>
+						<string>open</string>
+					</array>
+				</array>
+			</dict>
+			<key>description</key>
+			<string>Which PRs appear when you type `pr` with nothing after it.</string>
+			<key>label</key>
+			<string>Recent PRs Show</string>
+			<key>type</key>
+			<string>popupbutton</string>
+			<key>variable</key>
+			<string>gh_recent_state</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<false/>
+				<key>required</key>
+				<false/>
+				<key>text</key>
+				<string>Include team review requests</string>
+			</dict>
+			<key>description</key>
+			<string>Count review requests made to a team you're on (e.g. through CODEOWNERS), not only requests made to you.</string>
+			<key>label</key>
+			<string>Team Reviews</string>
+			<key>type</key>
+			<string>checkbox</string>
+			<key>variable</key>
+			<string>gh_team_reviews</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>defaultvalue</key>
+				<integer>3</integer>
+				<key>markercount</key>
+				<integer>10</integer>
+				<key>maxvalue</key>
+				<integer>9</integer>
+				<key>minvalue</key>
+				<integer>0</integer>
+				<key>onlystoponmarkers</key>
+				<true/>
+				<key>showmarkers</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>How many PRs waiting on your review to pin to the top of the recent list (0 turns pinning off). If more are waiting, a row opens them all on GitHub.</string>
+			<key>label</key>
+			<string>Pinned Review Requests</string>
+			<key>type</key>
+			<string>slider</string>
+			<key>variable</key>
+			<string>gh_pinned_reviews</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>defaultvalue</key>
+				<integer>9</integer>
+				<key>markercount</key>
+				<integer>7</integer>
+				<key>maxvalue</key>
+				<integer>21</integer>
+				<key>minvalue</key>
+				<integer>3</integer>
+				<key>onlystoponmarkers</key>
+				<true/>
+				<key>showmarkers</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>The maximum number of PRs to list.</string>
+			<key>label</key>
+			<string>Maximum Result Count</string>
+			<key>type</key>
+			<string>slider</string>
+			<key>variable</key>
+			<string>gh_max_results</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>https://yourcompany.atlassian.net</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Your Jira site. ⌥⌘⏎ on a PR opens the Jira key found in its title (or else its branch name) here.</string>
+			<key>label</key>
+			<string>Jira URL</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>gh_jira_base_url</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>ABC, DEF</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Optional. Only treat keys from these projects as Jira keys (comma or space separated), so things like SHA-256 are never mistaken for one.</string>
+			<key>label</key>
+			<string>Jira Projects</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>gh_jira_projects</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string></string>
+				<key>placeholder</key>
+				<string>/opt/homebrew/bin/gh</string>
+				<key>required</key>
+				<false/>
+				<key>trim</key>
+				<true/>
+			</dict>
+			<key>description</key>
+			<string>Only needed if gh isn't in /opt/homebrew/bin or /usr/local/bin.</string>
+			<key>label</key>
+			<string>gh Path</string>
+			<key>type</key>
+			<string>textfield</string>
+			<key>variable</key>
+			<string>gh_path</string>
+		</dict>
+	</array>
+	<key>variablesdontexport</key>
+	<array/>
+	<key>version</key>
+	<string>1.1.0</string>
+	<key>webaddress</key>
+	<string>https://github.com/squatto/alfred-github-prs</string>
+</dict>
+</plist>
